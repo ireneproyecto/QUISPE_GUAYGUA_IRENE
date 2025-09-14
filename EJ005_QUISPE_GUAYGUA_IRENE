@@ -1,0 +1,41 @@
+<html>   <!--INICIO DEL DOCUMENTO HTML O  LA PLANTILLA-->
+
+    <heas> <!-- INICIO DE LA CABECERA DE DOCUMENTO HTML-->
+    </heas> <!-- CIERRE DE LA CABECERA DEL DOCUMENTO HTML-->
+    <body> <!-- INICIO DEL CUERPO DE DOCUMENTO HTML-->
+        <!--LO QUE MOSTRARA EN PANTALLA-->
+        <p> <strong> MINERIA DE DATOS </strong> Una ciencia que conlleva historia </p>
+        <p> <em> Exploracion de Datos </em> : es un campo de la estadistica
+y las ciencias de la computacion referido al proceso que
+intenta descubrir patrones en grandes volumenes de conjuntos
+de datos. Utiliza los metodos de la inteligencia artificial,
+aprendizaje automatico, estadistica y sistemas de bases de
+datos. El objetivo general del proceso de mineria de datos
+consiste en extraer informacion de un conjunto de datos y
+transformarla en una estructura comprensible para su uso
+posterior. Ademas de la etapa de analisis en bruto, supone
+aspectos de gestion de datos y de bases de datos, de
+procesamiento de datos, del modelo y de las consideraciones de
+inferencia, de metricas de intereses, de consideraciones de la
+teoria de la complejidad computacional, de post-procesamiento
+de las estructuras descubiertas, de la visualizacion y de la
+actualizacion en linea
+</p>
+      <p> <em> Seloecion de Datos </em> : tanto en lo que se refiere a
+las variables objetivo (aquellas que se quiere predecir,
+calcular o inferir), como a las variables independientes (las
+que sirven para hacer el calculo o proceso), como posiblemente
+al muestreo de los registros disponibles. </p>
+     <p> <em> Analisis </em> :  en especial los histogramas, diagramas
+de dispersion, presencia de valores atipicos y ausencia de
+datos (valores nulos).
+</p>
+     <p> <em> Transformacion </em> : e realizara de diversas formas en
+funcion del analisis previo, con el objetivo de prepararlo para
+aplicar la tecnica de mineria de datos que mejor se adapte a los datos y al problema, a este paso tambien se le conoce como
+preprocesamiento de los datos. Un problema sustancial asociado
+al desarrollo de este tipo de sistemas cuando contienen texto
+en ingles es el tamaño de su vocabulario; que es mas grande
+que el de cualquier otra Lengua en el mundo.</p>
+    </body> <!--CIERRE DEL CUERPO DEL DOCUMENTO HTML-->
+</html> <!-- CIERRE DEL DOCUMENTO HTML-->

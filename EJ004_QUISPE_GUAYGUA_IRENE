@@ -1,0 +1,42 @@
+<html>   <!--INICIO DEL DOCUMENTO HTML O  LA PLANTILLA-->
+
+    <heas> <!-- INICIO DE LA CABECERA DE DOCUMENTO HTML-->
+        <h1> LA INTELIGENCIA ARTIFICIAL </h1>
+        <h2> Denominacion </h2>
+    </heas> <!-- CIERRE DE LA CABECERA DEL DOCUMENTO HTML-->
+    <body> <!-- INICIO DEL CUERPO DE DOCUMENTO HTML-->
+    <!--LO QUE MOSTRARA EN PANTALLA-->
+        <p> En 2019 la Comision Mundial de Etica del Conocimiento
+Cientifico y la Tecnologia (COMEST) de la UNESCO definio la
+inteligencia artificial como un campo que implica maquinas
+capaces de imitar determinadas funcionalidades de la
+inteligencia humana, incluidas caracteristicas como la
+percepcion, el aprendizaje, el razonamiento, la resolucion de
+problemas, la interaccion linguistica e incluso la produccion
+de trabajos creativos.
+ </p>
+ <h2> Tipos </h2>
+ <p> 
+ Los sistemas que piensan como humanos: Estos sistemas
+tratan de emular el pensamiento humano; por ejemplo, las redes
+neuronales artificiales. La automatizacion de actividades que
+vinculamos con procesos de pensamiento humano, actividades como
+la toma de decisiones, resolucion de problemas y aprendizaje.
+<br>
+ Los sistemas que actuan como humanos: Estos sistemas tratan
+de actuar como humanos; es decir, imitan el comportamiento
+humano; por ejemplo, la robotica (el estudio de como lograr
+que los computadores realicen tareas que, por el momento, los
+humanos hacen mejor). <br>
+ Los sistemas que piensan racionalmente: Es decir, con
+logica (idealmente), tratan de imitar el pensamiento racional
+del ser humano; por ejemplo, los sistemas expertos, (el estudio
+de los calculos que hacen posible percibir, razonar y actuar).
+<br>
+ Los sistemas que actuan racionalmente: Tratan de emular de
+forma racional el comportamiento humano; por ejemplo, los
+agentes inteligentes, que estan relacionados con conductas
+inteligentes en artefactos. <br>
+ </p>
+    </body> <!--CIERRE DEL CUERPO DEL DOCUMENTO HTML-->
+</html> <!-- CIERRE DEL DOCUMENTO HTML-->
